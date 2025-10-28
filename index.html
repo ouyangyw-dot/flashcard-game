@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>闪卡问答游戏</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <h1>中文词汇闪卡游戏</h1>
+
+    <div class="card-area">
+        <div id="flashcard" class="flashcard">
+            <div class="side front-side">
+                <p class="card-hint" id="question-type-hint"></p>
+                <div class="card-content" id="question-content">
+                    点击下一张开始
+                </div>
+            </div>
+
+            <div class="side back-side">
+                <p class="card-hint" id="answer-type-hint"></p>
+                <div class="card-content" id="answer-content">
+                    ...
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="controls">
+        <button id="flip-button">翻转卡片</button>
+        <button id="next-button">下一张</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
